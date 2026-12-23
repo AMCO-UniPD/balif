@@ -12,3 +12,6 @@ wheels/
 # Project files
 results/
 figures/
+.model_cache/
+.feedback_cache/
+results_resampled/
